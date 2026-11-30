@@ -1,0 +1,4 @@
+setTool("line");
+makeLine(1701, 1412, 1875, 1412);
+run("Set Scale...", "distance=173.6667 known=500 unit=um global");
+run("Scale Bar...", "width=500 height=200 location=[At Selection] horizontal bold overlay");
